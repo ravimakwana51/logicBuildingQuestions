@@ -135,30 +135,159 @@
 
 //? Check if a number is NaN and explain why NaN === NaN is false.
 
-let a =10;
-let b = "ravi";
-console.log(a-b);
+// let a =10;
+// let b = "ravi";
+// console.log(a-b);
 
+// if(a-b ===NaN){
+//     console.log(true);
+    
+// }
+// else{
+//     console.log(false);
+    
+// }
 
+// NaN ===NaN is false
 
 
 
 //? Convert a boolean to a number (true/false to 1/0).
+
+// let x = true == 1;
+// let y = false ==0;
+
+// let age  = 18;
+// let hadDrivingLicense  = 1;
+
+// if(age>=18 && hadDrivingLicense){
+//     console.log("can drive");
+    
+// }
+// else{
+//     console.log("can not drive");
+    
+// }
+
+
+
 //? Write a function that checks if a value is "truthy" or "falsy".
+
+// function addValue (value){
+
+//     if(value==true){
+//         console.log("truthy value " +value);
+        
+//     }else{
+//         console.log("falsey value "+value);
+        
+//     }
+// }
+
+// console.log(addValue(true-false));
+
+
 //? List and test all falsy values in JavaScript in a loop.
+
+
+
 //? Convert a number to a Boolean and explain edge cases (0, "", null, undefined).
+
+
+
 //? Write a function to check if a variable is a primitive or a reference type.
 
 // !Functions (21–32)
 
 //? Write a function that takes two numbers and returns their sum.
+
+// function sum(a,b){
+//     return a+b;
+// }
+// console.log(sum(5,5));
+
 //? Write a function that checks if a number is even or odd.
+// function checkOddEven(num){
+//     let x = num %2==0;
+//     if(x==0){
+//        return "odd "+ num;
+        
+//     }else{
+//         return "even " + num;
+        
+//     }
+// }
+// console.log(checkOddEven(6));
+
 //? Write a function that checks if a number is prime.
+// function NotPrime(num){
+//     if(num%2==0){
+//         return `this is not a prime number ${num}`
+      
+        
+//     }else{
+        
+//         return `this is prime number ${num}`
+        
+//     }
+// }
+// console.log(NotPrime(7));
+
 //? Write a recursive function to calculate the factorial of a number.
+
+// function calsFactorial(num){
+   
+//     // 1 = 1*1 = 1
+//     // 2 = 2*1 = 2
+//     // 3 = 3*2*1 = 6;
+//     // 4= 4*3*2*1 = 24
+//     // 5 = 5*4*3*2*1 = 120
+
+//     let i =1;
+//     for(char=1; char<=num; char++){
+//       i = i * char;
+//     }
+
+//     return i;
+// }
+
+
+
+// console.log(calsFactorial(5));
+
+
 //? Write a recursive function to generate the nth Fibonacci number.
+
+
 //? Write a function with default parameter values.
 //? Write a function that accepts a variable number of arguments using rest parameters.
 //? Convert a regular function into an arrow function and compare this behavior.
+
+let i =10;
+// !regular function
+// function factorial(num){
+//     let char = 1;
+//     for(i=1; i<=num; i++){
+//         char = char * i;
+//     }
+//     return char;
+// }
+// console.log(factorial(5));
+
+// !fatairo function
+//  const factorial=(num)=>{
+//     let char = 1;
+//     for(i=1; i<=num; i++){
+//         char = char * i;
+//     }
+//     return char;
+//  }
+
+// console.log(factorial(5));
+
+
+
+
 //? Write a higher-order function that takes another function as an argument.
 //? Write a function that returns another function (closures).
 //? Write an Immediately Invoked Function Expression (IIFE).
@@ -167,7 +296,130 @@ console.log(a-b);
 //! Arrays (33–47)
 
 //? Find the largest and smallest number in an array without using Math.max/Math.min.
+
+// const findLargestAndSmallestNUmber = (arr) =>{
+//     let smallNum = arr[0];
+//     let bigNum = arr[0];
+
+//     for(i=1; i<=arr.length; i++){
+//         if(arr[i]<smallNum){
+//             smallNum  = arr[i] ;
+
+//         }else if(arr[i]>bigNum){
+//             bigNum = arr[i];
+//         }
+//     }
+//     return `small number: ${smallNum} | big number: ${bigNum}`
+// }
+
+// console.log(findLargestAndSmallestNUmber([1,2,3,4,5,6,7,8,9,2,1,5]));
+
+
+
+// const getLargeSmallValue  = (num) =>{
+//     // return `${num}`;/
+//     let smallNum = num[0];
+//     let bigNum = num[0];
+
+//     for(let i=1; i<num.length; i++){
+//         if(num[i] <smallNum){
+//             smallNum = num[i];
+
+//         }else if(num[i] >bigNum ){
+//             bigNum = num[i];
+//         }
+      
+//     }
+//       return`small number is: ${smallNum} | big number is: ${bigNum}`
+// }
+
+// console.log(getLargeSmallValue([27,54,67,22,66,33,242,455,23]));
+// arr = ["ravi", "vishal", "veer", "tanvi", "satya"];
+
+
+// !!const sortName  = (curELe) =>{
+//         // const arr = ["ravi", "visal", "raj", "ruvik", "kishan"];
+
+// for (let i = 0; i < curELe.length; i++) {
+//     for (let j = i + 1; j < curELe.length; j++) {
+        
+//         let word1 = curELe[i];
+//         let word2 = curELe[j];
+
+//         let minLength = Math.min(word1.length, word2.length);
+
+//         for (let k = 0; k < minLength; k++) {
+//             if (word1.charCodeAt(k) > word2.charCodeAt(k)) {
+//                 let temp = curELe[i];
+//                 curELe[i] = curELe[j];
+//                 curELe[j] = temp;
+//                 break;
+//             } 
+//             else if (word1.charCodeAt(k) < word2.charCodeAt(k)) {
+//                 break;
+//             }
+//         }
+//     }
+// }
+
+// return curELe;
+
+        
+// }
+// console.log(sortName(["ravi", "visal", "raj", "ruvik" , "kishan"]));
+
+
+
+
 //? Reverse an array without using the built-in reverse() method.
+// function reverseArray(arr) {
+//     let start = 0;
+//     let end = arr.length - 1;
+
+//     while (start < end) {
+//         let temp = arr[start];
+//         arr[start] = arr[end];
+//         arr[end] = temp;
+
+//         start++;
+//         end--;
+//     }
+
+//     return arr;
+// }
+
+// console.log(reverseArray([1, 2, 3, 4, 5]));
+
+// console.log(reverse([3,5,3,7,4,24,5,852,34,54,21,55,54]));
+
+const reverse = (arr)=>{
+
+    let start = 0;
+    let end = arr.length;
+
+//    if(start<end) {
+//     arr[start] = start++;
+
+//    }else if(start>end){
+//     arr[end] = end--;
+//    }
+
+while(start<end){
+    let x = arr[start];
+    arr[start] = arr[end];
+    arr[end] = x;
+
+    start++;
+    end--;
+}
+
+   return `start = ${start} | end = ${end}`
+
+}
+
+console.log(reverse([12,32,23,43,21,33]));
+
+
 //? Remove duplicate values from an array.
 //? Find the sum and average of all numbers in an array.
 //? Sort an array of numbers in ascending and descending order.
