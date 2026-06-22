@@ -371,7 +371,8 @@ let i =10;
 
 
 
-//? Reverse an array without using the built-in reverse() method.
+// ? Reverse an array without using the built-in reverse() method.
+
 // function reverseArray(arr) {
 //     let start = 0;
 //     let end = arr.length - 1;
@@ -388,56 +389,312 @@ let i =10;
 //     return arr;
 // }
 
-// console.log(reverseArray([1, 2, 3, 4, 5]));
+// console.log(reverseArray([3,5,3,7,4,24,5,852,34,54,21,55,54]));
 
-// console.log(reverse([3,5,3,7,4,24,5,852,34,54,21,55,54]));
 
-const reverse = (arr)=>{
+// !**********************************************************************************/
 
-    let start = 0;
-    let end = arr.length;
 
-//    if(start<end) {
-//     arr[start] = start++;
+// function reverserray(arr) {
+//     let start = 0;
+//      let end = arr.length - 1;
 
-//    }else if(start>end){
-//     arr[end] = end--;
-//    }
+//     while(start < end){
+//         let x  = arr[start];
+//         arr[start] = arr[end];
+//         arr[end] = x;
 
-while(start<end){
-    let x = arr[start];
-    arr[start] = arr[end];
-    arr[end] = x;
+//         start++;
+//         end--;
+       
 
-    start++;
-    end--;
-}
+//     }
+//     return arr;
+  
+    
+// }
 
-   return `start = ${start} | end = ${end}`
+// console.log(reverserray([9,8,7,6,5,4,3,2,1]));
 
-}
+// function reverseArray(arr) {
+//     let start = 0;
+//     let end = arr.length - 1;
 
-console.log(reverse([12,32,23,43,21,33]));
+//     while (start < end) {
+//         let x = arr[start];
+//         arr[start] = arr[end];
+//         arr[end] = x;
+
+//         start++;
+//         end--;
+//     }
+//     return arr;
+// }
+
+// console.log(reverseArray([9, 8, 7, 6, 5, 4, 3, 2, 1]));
 
 
 //? Remove duplicate values from an array.
+
+// const removeDublicateValue  = (arr)=>{
+//       return [...new Set(arr)];
+// }
+
+// console.log(removeDublicateValue([1,2,1,2,3,4,4,3,2,1,1,2,3,3,4,4,2,1,1,8,6,7,8,6,5,8,9,7,6,5,4,3,2,5,6,7,7,6]));
+
 //? Find the sum and average of all numbers in an array.
+
+// function sumAndAverage(num) {
+
+//     let sum = 0 ;
+     
+//     for(i= 1; i<num.length; i++){
+//         sum += num[i] ;
+//     }
+
+//     let average  = sum/num.length;
+//     return `sum of total number is: ${sum}|  average of total number is: ${average}`
+    
+// }
+
+// console.log(sumAndAverage([3,5,3,7,4,24,5,852,34,54,21,55,54]));
+
+
 //? Sort an array of numbers in ascending and descending order.
-//? Merge two arrays and remove duplicate values from the result.
+
+
+
+
+
+// //? Merge two arrays and remove duplicate values from the result.
+
+// function MergeToArray(array1,arry2){
+  
+//     let merge = [...array1, ...arry2];
+//     let ddv = [...new Set(merge)]
+
+//     return ddv
+// }
+
+// console.log(MergeToArray([2,3,5],[5,3,5,]));
+
 //? Find the second largest number in an array.
+
+// function SecondLargestNUmber(arr){
+//     let first = arr[0];
+//     let last = arr[0];
+//     let secondLarge  = arr[0];
+//     let secondfirst = arr[0]
+
+//     for(let i = 1; i<arr.length; i++){
+//        if(arr[i]<first){
+//         seondfirst = first
+//         first = arr[i]; 
+
+//        }else if(arr[i]>last){
+//         secondLarge = last;
+//         last = arr[i];
+
+       
+//        } else if(arr[i]> secondLarge && arr[i] <last){
+//             secondLarge= arr[i];
+//         }else if(arr[i] >- secondfirst && arr[i] > first){
+//             secondfirst = arr[i];
+//         }
+      
+
+       
+       
+//     }
+//     return {first,secondfirst ,last, secondLarge}
+   
+// }
+
+// console.log(SecondLargestNUmber([2,4,6,5,4,2,8]));
+
+
 //? Write a function to flatten a nested array (e.g., [1,[2,3],[4,[5]]]).
+
+// function flatten(arr){
+//   let result = [];
+//   for(let i = 0; i<arr.length; i++){
+//     if(Array.isArray(arr[i])){
+//         result = result.concat(flatten(arr[i]))
+//     }else{
+//         result.push(arr[i])
+//     }
+//   }
+//   return result
+
+// }
+// console.log(flatten([1,[2,3],[4,[5]]]));
+
+// function joiarray(arr) {
+//     let result = [];
+
+//     for(let i = 0 ; i<arr.length; i++){
+//         if(Array.isArray(arr[i])){
+//             result= result.concat(joiarray(arr[i]))
+//         }else{
+//             result.push(arr[i])
+//         }
+//     }
+//     return result;
+    
+// }
+
+// console.log(joiarray([1,[2,3,[4,5,6,[7,8,9,10]]]]));
+
+
+
 //? Filter out all even numbers from an array using filter().
+
+// const EvenNumber = (arr)=>{
+
+//     return arr.filter(curEle=> curEle%2===0);
+
+// }
+// console.log(EvenNumber( [5,7,2,  21,4, 66, 8, 11, 6, 34,20, 22, 88, 90]));
+
+
 //? Use map() to double every number in an array.
+
+// function double(arr){
+//    let double = []
+//     for(let i =1 ; i<=arr.length; i++){
+//        double=arr.map((cuEle)=>{
+//         return cuEle*2
+//        })
+        
+//     }
+//     return double
+// }
+
+// console.log(double([2,4,8,12,16,3,9,5,7]));
+
+
 //? Use reduce() to find the total sum of an array.
+
+
+// function findReduce(arr){
+//     reduce  = [];
+
+//     for(i=1; i<arr.length;i++){
+
+//         reduce = arr.reduce((cuEle,index)=>{
+//             return cuEle+index;
+//         })
+//            reduce + arr[i];
+        
+//     }
+//   return reduce;
+// }
+
+// console.log(findReduce([2,4,5,6,4,5,3,6,1,8]));
+
+
 //? Check if an array contains a specific value using includes() and a manual loop.
+
+// function oddEven(arr){
+
+//     let even = [];
+//   let  odd =[];
+
+//     for(let i =1; i<arr.length; i++){
+
+//         if(arr[i]%2===0){
+//             even.push(arr[i])
+//         }else{
+//             odd.push(arr[i])
+//         }
+//     }
+//     return {even, odd}
+
+//     }
+
+
+// console.log(oddEven([2,34,99,4,5,56,33,12,6,4,5,3,6,1,8,7,13,44,33,55,77]));
+
+
 //? Write a function that counts how many times each element appears in an array.
+
+// function countEle(arr) {
+//     let count = {};
+
+//     for(let i=1;i<arr.length; i++){
+
+//         if(count[arr[i]]){
+//             count[arr[i]] ++;
+
+//         }else{
+//             count[arr[i]] =1;
+//         }
+//     }
+//     return {count}
+// }
+
+// console.log(countElements([1, 2, 3, 2, 1, 4, 2, 3]));
+// console.log(CountELe([3,5,3,3,3,5,6]));
+// console.log(countEle([3,5,3,3,3,5,5,6]));
+
+
+
 //? Split an array into two arrays: one with even numbers, one with odd numbers.
+
+    // function EvenOdd(arr1,arr2){
+    //     let even = [];
+    //     let odd = [];
+        
+    //     //! addition in array 
+    //     let result = arr1.concat(arr2);
+    //     // return result;
+
+    //     for(let i =1; i<result.length;i++){
+    //       if(result[i]%2===0){
+    //         even.push(result[i]);
+    //       }else{
+    //         odd.push(result[i])
+    //       }
+    //     }
+        
+
+
+    
+    //     return {even, odd}
+
+    // }
+    // console.log(EvenOdd([1,2,4,3,5,7,4,6,8],[3,6,7,5,20,17,12]));
+
 //? Rotate an array left by one position (first element moves to the end).
 
 //! Math (48–57)
 
 //? Write a program to check if a number is positive, negative, or zero.
+
+// function checkNumber(num){
+//     const sign= Math.sign(num);
+//     const abs  = Math.abs(num);
+
+//     if(sign ===1){
+//        return  `positive number ${abs}`
+//     }else if(sign-1){
+//         return `nagetive number ${abs}`
+//     }else if(sign===0){
+//         return `zero ${abs}`
+//     }
+
+    
+
+// }
+// console.log(checkNumber(0));
+
+
 //? Find the GCD (Greatest Common Divisor) of two numbers.
+
+function gdc(a,b) {
+
+
+
 //? Find the LCM (Least Common Multiple) of two numbers.
 //? Convert a temperature from Celsius to Fahrenheit and vice versa.
 //? Calculate the area and perimeter of a rectangle/circle given inputs.
